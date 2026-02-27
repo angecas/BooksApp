@@ -29,6 +29,18 @@
 		74D0ED362F4E380500A57CDE /* BooksAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BooksAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		74D0EFA22F52264600A57CDE /* Exceptions for "BooksAppTests" folder in "Compile Sources" phase from "BooksAppTests" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 74D0ED282F4E380500A57CDE /* Sources */;
+			membershipExceptions = (
+				Resources/Book.json,
+				Resources/Book2.json,
+				Resources/Books.json,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		74D0ED1E2F4E380400A57CDE /* BooksApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
@@ -37,6 +49,9 @@
 		};
 		74D0ED2F2F4E380500A57CDE /* BooksAppTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				74D0EFA22F52264600A57CDE /* Exceptions for "BooksAppTests" folder in "Compile Sources" phase from "BooksAppTests" target */,
+			);
 			path = BooksAppTests;
 			sourceTree = "<group>";
 		};
@@ -328,6 +343,7 @@
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
@@ -384,6 +400,7 @@
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
